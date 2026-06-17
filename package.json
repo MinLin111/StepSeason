@@ -1,0 +1,9 @@
+{
+  "name": "stepseason-factory",
+  "version": "1.0.0",
+  "description": "StepSeason Factory — обувная мануфактура, производство обуви на заказ",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

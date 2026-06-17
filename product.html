@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Карточка модели | StepSeason Factory — обувная фабрика</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://db.onlinewebfonts.com/c/4e693065cb1e0d7ce90f0ae79a340fbb?family=Misto" rel="stylesheet"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="product-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.7"><path d="M4 20h16M6 20V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11M9 7V5a3 3 0 0 1 6 0v2" /></svg></span>
+          <span class="brand-copy"><span class="brand-title">StepSeason Factory</span><span class="brand-subtitle">обувная мануфактура</span></span>
+        </a>
+        <nav class="nav" data-nav>
+          <a href="index.html" data-nav-link="home">Главная</a>
+          <a href="catalog.html" data-nav-link="catalog">Каталог</a>
+          <a href="about.html" data-nav-link="about">О нас</a>
+          <a href="portfolio.html" data-nav-link="portfolio">Портфолио</a>
+          <a href="b2b.html" data-nav-link="b2b">Для бизнеса</a>
+          <a href="contacts.html" data-nav-link="contacts">Контакты</a>
+        </nav>
+        <div class="header-actions">
+          <a class="header-badge-link" href="favorites.html">Избранное <strong data-favorites-count>0</strong></a>
+          <a class="header-badge-link" href="cart.html">Корзина <strong data-cart-count>0</strong></a>
+          <a class="btn btn-primary" href="contacts.html#lead-form">Оставить заявку</a>
+          <button class="menu-toggle" type="button" aria-label="Открыть меню" data-menu-toggle><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="product-hero">
+        <div class="container">
+          <div class="product-intro" data-reveal>
+            <span class="eyebrow">Модель</span>
+            <h1>Каждая пара обуви — это индивидуальный проект с учётом стиля, посадки и сезона</h1>
+            <p class="section-text">На странице модели мы показываем не только фотографию, но и рассказываем, из каких материалов сделана обувь, какой у неё срок производства и как она сидит на ноге.</p>
+          </div>
+          <div class="section-heading" data-reveal>
+            <div>
+              <span class="eyebrow">Детали модели</span>
+              <h2>Всё о паре: материалы, размеры, сроки изготовления</h2>
+            </div>
+            <p>Страница помогает принять решение о заказе: показаны материалы, особенности и гарантии.</p>
+          </div>
+          <div class="product-layout">
+            <div data-product-detail data-reveal></div>
+            <article class="detail-card" data-detail-card data-reveal></article>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="spec-grid">
+            <article class="spec-card" data-reveal>
+              <strong>Что вы получаете</strong>
+              <p class="section-text">Готовую пару обуви, сшитую по вашим размерам, с учётом особенностей вашей стопы и пожеланий по дизайну.</p>
+            </article>
+            <article class="spec-card" data-reveal>
+              <strong>Что мы согласуем</strong>
+              <p class="section-text">Верх, подошву, фурнитуру, цвет, материал, сроки производства — до запуска в работу.</p>
+            </article>
+            <article class="spec-card" data-reveal>
+              <strong>Что дальше</strong>
+              <p class="section-text">После оформления заявки мы связываемся с вами, уточняем все детали и запускаем изготовление образца.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="cta-banner" data-reveal>
+            <span class="eyebrow">Следующий шаг</span>
+            <h2>Хотите такую же модель под свои параметры?</h2>
+            <p>Оставьте заявку, и мы свяжемся с вами, чтобы обсудить материалы, размеры и сроки изготовления.</p>
+            <div class="hero-actions">
+              <a class="btn btn-light" href="checkout.html">Оформить заказ</a>
+              <a class="btn btn-secondary" href="contacts.html#lead-form">Оставить заявку</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <div>
+              <span class="eyebrow">Похожие модели</span>
+              <h2>Ещё несколько моделей в том же стиле</h2>
+            </div>
+            <p>Похожие карточки помогают найти другие пары, которые могут вам подойти.</p>
+          </div>
+          <div class="related-grid" data-related-grid></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-shell">
+          <div><strong>StepSeason Factory</strong><p class="product-meta">Детальные страницы моделей обуви с акцентом на качество и комфорт.</p></div>
+          <div class="footer-links"><a href="catalog.html">Каталог</a><a href="portfolio.html">Портфолио</a><a href="checkout.html">Заказать</a></div>
+        </div>
+      </div>
+    </footer>
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

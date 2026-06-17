@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Панель управления | StepSeason Factory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="./admin.css" />
+</head>
+<body class="admin-page">
+  <div class="admin-access" data-admin-access hidden>
+    <div class="admin-access-card">
+      <span class="eyebrow">Защищённый раздел</span>
+      <h1>Нужны права администратора</h1>
+      <p>Войдите под учётной записью администратора, чтобы управлять каталогом, заказами и пользователями.</p>
+      <a class="btn btn-primary" href="../auth.html">Перейти ко входу</a>
+    </div>
+  </div>
+
+  <aside class="admin-sidebar">
+    <a class="admin-logo" href="../index.html">
+      <h2>StepSeason</h2>
+      <span>Admin Panel</span>
+    </a>
+    <nav class="admin-nav">
+      <button class="admin-nav-btn active" data-admin-tab="dashboard">Статистика</button>
+      <button class="admin-nav-btn" data-admin-tab="products">Каталог</button>
+      <button class="admin-nav-btn" data-admin-tab="orders">Заказы</button>
+      <button class="admin-nav-btn" data-admin-tab="leads">Заявки</button>
+      <button class="admin-nav-btn" data-admin-tab="users">Пользователи</button>
+      <button class="admin-nav-btn" data-admin-tab="settings">Настройки</button>
+    </nav>
+    <div class="admin-sidebar-footer">
+      <a href="../index.html">Вернуться на сайт</a>
+      <button type="button" data-admin-logout>Выйти</button>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <header class="admin-header">
+      <div><span class="admin-kicker">Информационная система</span><h1>Панель управления</h1><p>Управление товарами, заказами, заявками и ролями пользователей.</p></div>
+      <div class="admin-header-actions"><button class="btn btn-secondary" id="refresh-data-btn">Обновить данные</button><button class="btn btn-primary" id="add-product-btn">Добавить товар</button></div>
+    </header>
+    <div class="admin-global-status" data-admin-status></div>
+
+    <section class="admin-section active" id="dashboard-section">
+      <div class="stats-grid">
+        <article class="stats-card"><span>Товаров</span><h2 data-total-products>0</h2></article>
+        <article class="stats-card"><span>Заказов</span><h2 data-total-orders>0</h2></article>
+        <article class="stats-card"><span>Пользователей</span><h2 data-total-users>0</h2></article>
+        <article class="stats-card"><span>Новых заказов</span><h2 data-new-orders>0</h2></article>
+        <article class="stats-card stats-card-wide"><span>Предварительная выручка</span><h2 data-total-revenue>0 ₽</h2></article>
+      </div>
+      <div class="admin-block">
+        <div class="block-header"><div><span>Последние операции</span><h3>Последние заказы</h3></div></div>
+        <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>ID</th><th>Клиент</th><th>Состав</th><th>Статус</th><th>Сумма</th><th>Дата</th></tr></thead><tbody data-last-orders></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="admin-section" id="products-section">
+      <div class="admin-block">
+        <div class="block-header"><div><span>CRUD каталога</span><h3>Каталог товаров</h3></div><input class="admin-search" type="search" placeholder="Поиск по названию или категории" data-product-search /></div>
+        <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Фото</th><th>Название</th><th>Категория</th><th>Цена</th><th>Срок</th><th>Действия</th></tr></thead><tbody data-products-table></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="admin-section" id="orders-section">
+      <div class="admin-block">
+        <div class="block-header"><div><span>Order-to-Cash</span><h3>Заказы</h3></div><div class="admin-filter-row"><input class="admin-search" type="search" placeholder="Клиент, email или ID" data-order-search /><select class="admin-select" data-order-filter><option value="all">Все статусы</option><option>Новый</option><option>Принят</option><option>Готовится</option><option>Готов</option><option>Доставлен</option><option>Отменён</option></select></div></div>
+        <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>ID</th><th>Клиент</th><th>Контакты</th><th>Состав</th><th>Статус</th><th>Сумма</th><th>Дата</th></tr></thead><tbody data-orders-table></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="admin-section" id="leads-section">
+      <div class="admin-block">
+        <div class="block-header"><div><span>Обратная связь</span><h3>Заявки</h3></div><input class="admin-search" type="search" placeholder="Имя, телефон, компания" data-lead-search /></div>
+        <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Имя</th><th>Телефон</th><th>Email</th><th>Тип</th><th>Сообщение</th><th>Дата</th></tr></thead><tbody data-leads-table></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="admin-section" id="users-section">
+      <div class="admin-block">
+        <div class="block-header"><div><span>RBAC</span><h3>Пользователи и роли</h3></div><input class="admin-search" type="search" placeholder="Имя, email или компания" data-user-search /></div>
+        <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Пользователь</th><th>Контакты</th><th>Компания</th><th>Роль</th><th>Создан</th><th>Действия</th></tr></thead><tbody data-users-table></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="admin-section" id="settings-section">
+      <div class="admin-block">
+        <div class="block-header"><div><span>Интерфейс</span><h3>Настройки студии</h3></div></div>
+        <form data-settings-form>
+          <div class="settings-grid"><label>Название магазина<input type="text" name="name" value="StepSeason Factory" /></label><label>Email<input type="email" name="email" value="hello@stepseason.ru" /></label><label>Телефон<input type="text" name="phone" value="+7 (999) 999-99-99" /></label><label>Порог бесплатной доставки<input type="number" name="freeDelivery" value="200000" /></label></div>
+          <button class="btn btn-primary" type="submit">Сохранить настройки</button><span class="settings-status" data-settings-status></span>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="admin-modal" id="product-modal" aria-hidden="true">
+    <div class="admin-modal-content">
+      <div class="modal-header"><div><span class="admin-kicker">Карточка каталога</span><h3 data-product-modal-title>Добавить товар</h3></div><button class="modal-close" id="close-modal" type="button">✕</button></div>
+      <form id="product-form">
+        <input type="hidden" name="id" />
+        <div class="admin-form-grid">
+          <label>Название<input type="text" name="name" required /></label>
+          <label>Категория<select name="category" required><option value="kitchen">Кухни</option><option value="wardrobe">Гардеробные</option><option value="living">Гостиные</option><option value="bathroom">Ванные</option><option value="office">Домашний офис</option><option value="hall">Прихожие</option></select></label>
+          <label>Стиль<select name="style"><option value="minimal">Минимализм</option><option value="modern">Современный</option><option value="warm">Тёплый минимализм</option><option value="scandi">Scandi</option></select></label>
+          <label>Помещение<select name="room"><option value="kitchen">Кухня</option><option value="bedroom">Спальня</option><option value="living">Гостиная</option><option value="bathroom">Ванная</option><option value="office">Кабинет</option><option value="hall">Прихожая</option></select></label>
+          <label>Цена, ₽<input type="number" name="priceValue" min="0" required /></label>
+          <label>Текст цены<input type="text" name="price" placeholder="от 250 000 ₽" required /></label>
+          <label>Срок<input type="text" name="leadTime" placeholder="20 дней" required /></label>
+          <label>Вес, кг<input type="number" name="weightKg" min="1" value="60" /></label>
+          <label class="full-width">Материалы<input type="text" name="material" /></label>
+          <label class="full-width">Описание<textarea name="description" required></textarea></label>
+          <label class="full-width">URL главного изображения<input type="url" name="image" required /></label>
+          <label class="full-width">Галерея — по одному URL в строке<textarea name="gallery"></textarea></label>
+          <label class="full-width">Особенности — по одной в строке<textarea name="features"></textarea></label>
+        </div>
+        <div class="admin-modal-actions"><button class="btn btn-primary" type="submit">Сохранить товар</button><span data-product-form-status></span></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./admin.js"></script>
+</body>
+</html>

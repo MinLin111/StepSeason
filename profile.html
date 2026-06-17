@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Личный кабинет | StepSeason Factory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://db.onlinewebfonts.com/c/4e693065cb1e0d7ce90f0ae79a340fbb?family=Misto" rel="stylesheet" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.7"><path d="M4 20h16M6 20V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11M9 7V5a3 3 0 0 1 6 0v2" /></svg></span><span class="brand-copy"><span class="brand-title">StepSeason Factory</span><span class="brand-subtitle">custom furniture atelier</span></span></a>
+        <nav class="nav" data-nav><a href="index.html" data-nav-link="home">Главная</a><a href="catalog.html" data-nav-link="catalog">Каталог</a><a href="about.html" data-nav-link="about">О нас</a><a href="portfolio.html" data-nav-link="portfolio">Портфолио</a><a href="b2b.html" data-nav-link="b2b">Для бизнеса</a>
+          <a href="contacts.html" data-nav-link="contacts">Контакты</a></nav>
+        <div class="header-actions"><a class="header-badge-link" href="favorites.html">Избранное <strong data-favorites-count>0</strong></a><a class="header-badge-link" href="cart.html">Корзина <strong data-cart-count>0</strong></a><button class="menu-toggle" type="button" aria-label="Открыть меню" data-menu-toggle><span></span><span></span><span></span></button></div>
+      </div>
+    </header>
+
+    <main>
+  
+
+      <section>
+        <div class="container profile-shell" data-profile-shell>
+          <aside class="profile-sidebar" data-reveal>
+            <span class="profile-avatar">AM</span>
+            <h2 data-profile-name>Клиент</h2>
+            <p data-profile-role>Частный клиент</p>
+            <div class="profile-discount" data-profile-discount hidden>Персональная скидка <strong data-profile-discount-value>0%</strong></div>
+            <a class="btn btn-secondary" href="admin/admin.html" data-admin-profile-link hidden>Открыть админ-панель</a>
+            <button class="btn btn-secondary" type="button" data-logout>Выйти</button>
+          </aside>
+
+          <div class="profile-content">
+            <article class="form-card" data-reveal>
+              <div class="section-heading compact-heading"><div><span class="eyebrow">Данные клиента</span><h2>Профиль</h2></div></div>
+              <form data-profile-form>
+                <div class="field-row"><label>Имя<input type="text" name="name" required /></label><label>Email<input type="email" name="email" disabled /></label></div>
+                <div class="field-row"><label>Телефон<input type="tel" name="phone" /></label><label>Город<input type="text" name="city" /></label></div>
+                <div data-b2b-profile-fields hidden><div class="field-row"><label>Компания<input type="text" name="company" /></label><label>ИНН<input type="text" name="inn" /></label></div></div>
+                <label>Новый пароль<input type="password" name="password" minlength="6" placeholder="Оставьте пустым, если менять не нужно" /></label>
+                <button class="btn btn-primary" type="submit">Сохранить изменения</button>
+                <div class="status-message" data-profile-status></div>
+              </form>
+            </article>
+
+            <div class="section-heading" data-reveal><div><span class="eyebrow">История</span><h2>Мои заказы</h2></div><p>Повторите предыдущий заказ одним нажатием или следите за его текущим статусом.</p></div>
+            <div class="profile-orders" data-profile-orders></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container"><div class="footer-shell"><div><strong>StepSeason Factory</strong><p class="product-meta">Сервис заказа мебели с историей и статусами.</p></div><div class="footer-links"><a href="catalog.html">Каталог</a><a href="cart.html">Корзина</a><a href="contacts.html">Контакты</a></div></div></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

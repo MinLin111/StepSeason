@@ -1,0 +1,24 @@
+RewriteEngine On
+
+# Передаём Bearer-токен в PHP под Apache.
+SetEnvIf Authorization "(.+)" HTTP_AUTHORIZATION=$1
+
+# Закрываем служебные файлы и SQL-миграции от веб-доступа.
+RewriteRule ^(?:database|docker)/ - [F,L]
+<FilesMatch "^(Dockerfile|docker-compose\.yml|README\.md|CRITERIA\.md|\.env.*)$">
+    Require all denied
+</FilesMatch>
+
+# REST API на единую точку входа PHP.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^api(?:/.*)?$ api/index.php [QSA,L]
+
+# Короткие адреса страниц без расширения.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([A-Za-z0-9_-]+)/?$ $1.html [L]
+
+# Административная панель.
+RewriteRule ^admin/?$ admin/admin.html [L]
+AddDefaultCharset UTF-8

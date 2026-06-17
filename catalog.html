@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог обуви | StepSeason Factory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://db.onlinewebfonts.com/c/4e693065cb1e0d7ce90f0ae79a340fbb?family=Misto" rel="stylesheet"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="catalog-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="1.7">
+              <path d="M4 20h16M6 20V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11M9 7V5a3 3 0 0 1 6 0v2" />
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <span class="brand-title">StepSeason Factory</span>
+            <span class="brand-subtitle">обувное производство</span>
+          </span>
+        </a>
+        <nav class="nav" data-nav>
+          <a href="index.html" data-nav-link="home">Главная</a>
+          <a href="catalog.html" data-nav-link="catalog">Каталог</a>
+          <a href="about.html" data-nav-link="about">О нас</a>
+          <a href="portfolio.html" data-nav-link="portfolio">Портфолио</a>
+          <a href="b2b.html" data-nav-link="b2b">Для бизнеса</a>
+          <a href="contacts.html" data-nav-link="contacts">Контакты</a>
+        </nav>
+        <div class="header-actions">
+          <a class="header-badge-link" href="favorites.html">Избранное <strong data-favorites-count>0</strong></a>
+          <a class="header-badge-link" href="cart.html">Корзина <strong data-cart-count>0</strong></a>
+          <a class="btn btn-primary" href="contacts.html#lead-form">Оставить заявку</a>
+          <button class="menu-toggle" type="button" aria-label="Открыть меню" data-menu-toggle>
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-shell catalog-hero">
+            <span class="eyebrow">Каталог обуви</span>
+            <h1>Готовые модели и коллекции под заказ в спокойной структуре</h1>
+            <p>Выберите готовую пару, сохраните её в избранное или переходите к индивидуальным решениям через фильтры.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="catalog-toolbar" data-reveal>
+            <div>
+              <span class="eyebrow">Готовые решения</span>
+              <h2>Быстрый старт без перегруза</h2>
+              <p class="section-text">Эти модели можно сразу сохранить или добавить в корзину, а затем перейти к оформлению заказа.</p>
+            </div>
+          </div>
+
+          <div class="ready-grid">
+            <article class="ready-card" data-reveal>
+              <div class="ready-media">
+                <img src="https://i.pinimg.com/736x/00/ef/a5/00efa512252e796b0e80a2ba6881fed4.jpg" alt="Autumn Loafers" />
+              </div>
+              <div class="ready-body">
+                <div class="price-row"><span class="tag">Готовая модель</span><span class="tag">от 8 900 ₽</span></div>
+                <h3>Autumn Loafers</h3>
+                <p class="product-meta">Осенние лоферы из натуральной замши с мягкой подошвой и спокойной палитрой.</p>
+                <div class="product-tags"><span class="chip">35-42 размер</span><span class="chip">14 дней</span></div>
+                <div class="ready-actions">
+                  <button class="btn btn-secondary" type="button" data-add-favorite data-item-id="ready-kitchen-start" data-item-name="Autumn Loafers" data-item-image="https://i.pinimg.com/736x/00/ef/a5/00efa512252e796b0e80a2ba6881fed4.jpg" data-item-price="от 8 900 ₽" data-item-lead-time="14 дней" data-item-link="checkout.html" data-item-type="ready">В избранное</button>
+                  <button class="btn btn-primary" type="button" data-add-cart data-item-id="ready-kitchen-start" data-item-name="Autumn Loafers" data-item-image="https://i.pinimg.com/736x/00/ef/a5/00efa512252e796b0e80a2ba6881fed4.jpg" data-item-price="от 8 900 ₽" data-item-lead-time="14 дней" data-item-link="checkout.html" data-item-type="ready">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="ready-card" data-reveal>
+              <div class="ready-media">
+                <img src="https://i.pinimg.com/736x/8d/86/1d/8d861df6cc64bd6b5f1f711cd93d9976.jpg" alt="Winter Boots Calm" />
+              </div>
+              <div class="ready-body">
+                <div class="price-row"><span class="tag">Готовая модель</span><span class="tag">от 12 900 ₽</span></div>
+                <h3>Winter Boots Calm</h3>
+                <p class="product-meta">Зимние ботинки с мембранной защитой, мягким утеплителем и износостойкой подошвой.</p>
+                <div class="product-tags"><span class="chip">36-43 размер</span><span class="chip">12 дней</span></div>
+                <div class="ready-actions">
+                  <button class="btn btn-secondary" type="button" data-add-favorite data-item-id="ready-wardrobe-calm" data-item-name="Winter Boots Calm" data-item-image="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1200&q=80" data-item-price="от 12 900 ₽" data-item-lead-time="12 дней" data-item-link="checkout.html" data-item-type="ready">В избранное</button>
+                  <button class="btn btn-primary" type="button" data-add-cart data-item-id="ready-wardrobe-calm" data-item-name="Winter Boots Calm" data-item-image="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1200&q=80" data-item-price="от 12 900 ₽" data-item-lead-time="12 дней" data-item-link="checkout.html" data-item-type="ready">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="ready-card" data-reveal>
+              <div class="ready-media">
+                <img src="https://i.pinimg.com/736x/ff/3a/a7/ff3aa7d26e1713fe510f7f357feb472c.jpg" alt="Spring Sneakers Set" />
+              </div>
+              <div class="ready-body">
+                <div class="price-row"><span class="tag">Готовая модель</span><span class="tag">от 7 500 ₽</span></div>
+                <h3>Spring Sneakers Set</h3>
+                <p class="product-meta">Лёгкие кроссовки для весны с дышащим текстилем и анатомической стелькой.</p>
+                <div class="product-tags"><span class="chip">36-44 размер</span><span class="chip">10 дней</span></div>
+                <div class="ready-actions">
+                  <button class="btn btn-secondary" type="button" data-add-favorite data-item-id="ready-office-mono" data-item-name="Spring Sneakers Set" data-item-image="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80" data-item-price="от 7 500 ₽" data-item-lead-time="10 дней" data-item-link="checkout.html" data-item-type="ready">В избранное</button>
+                  <button class="btn btn-primary" type="button" data-add-cart data-item-id="ready-office-mono" data-item-name="Spring Sneakers Set" data-item-image="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80" data-item-price="от 7 500 ₽" data-item-lead-time="10 дней" data-item-link="checkout.html" data-item-type="ready">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="ready-card" data-reveal>
+              <div class="ready-media">
+                <img src="https://i.pinimg.com/736x/c1/ba/c1/c1bac1f31c4adc96a4f5eaeb754d5931.jpg" alt="Summer Sandals Soft" />
+              </div>
+              <div class="ready-body">
+                <div class="price-row"><span class="tag">Готовая модель</span><span class="tag">от 5 900 ₽</span></div>
+                <h3>Summer Sandals Soft</h3>
+                <p class="product-meta">Летние сандалии с мягкой колодкой и натуральной кожей для комфорта.</p>
+                <div class="product-tags"><span class="chip">35-41 размер</span><span class="chip">9 дней</span></div>
+                <div class="ready-actions">
+                  <button class="btn btn-secondary" type="button" data-add-favorite data-item-id="ready-bath-soft" data-item-name="Summer Sandals Soft" data-item-image="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1200&q=80" data-item-price="от 5 900 ₽" data-item-lead-time="9 дней" data-item-link="checkout.html" data-item-type="ready">В избранное</button>
+                  <button class="btn btn-primary" type="button" data-add-cart data-item-id="ready-bath-soft" data-item-name="Summer Sandals Soft" data-item-image="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1200&q=80" data-item-price="от 5 900 ₽" data-item-lead-time="9 дней" data-item-link="checkout.html" data-item-type="ready">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="ready-card" data-reveal>
+              <div class="ready-media">
+                <img src="https://i.pinimg.com/736x/2b/76/a9/2b76a94f3460f91a5ab387f1ade40d38.jpg" alt="Chelsea Boots Frame" />
+              </div>
+              <div class="ready-body">
+                <div class="price-row"><span class="tag">Готовая модель</span><span class="tag">от 10 900 ₽</span></div>
+                <h3>Chelsea Boots Frame</h3>
+                <p class="product-meta">Классические челси на тракторной подошве с лаконичным дизайном.</p>
+                <div class="product-tags"><span class="chip">38-45 размер</span><span class="chip">11 дней</span></div>
+                <div class="ready-actions">
+                  <button class="btn btn-secondary" type="button" data-add-favorite data-item-id="ready-living-frame" data-item-name="Chelsea Boots Frame" data-item-image="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80" data-item-price="от 10 900 ₽" data-item-lead-time="11 дней" data-item-link="checkout.html" data-item-type="ready">В избранное</button>
+                  <button class="btn btn-primary" type="button" data-add-cart data-item-id="ready-living-frame" data-item-name="Chelsea Boots Frame" data-item-image="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80" data-item-price="от 10 900 ₽" data-item-lead-time="11 дней" data-item-link="checkout.html" data-item-type="ready">В корзину</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="ready-card" data-reveal>
+              <div class="ready-media">
+                <img src="https://i.pinimg.com/1200x/56/86/7b/56867bec86af775db8764485804d9845.jpg" alt="House Slippers Set" />
+              </div>
+              <div class="ready-body">
+                <div class="price-row"><span class="tag">Готовая модель</span><span class="tag">от 3 900 ₽</span></div>
+                <h3>House Slippers Set</h3>
+                <p class="product-meta">Домашние тапочки с мягкой стелькой и нескользящей подошвой.</p>
+                <div class="product-tags"><span class="chip">35-43 размер</span><span class="chip">8 дней</span></div>
+                <div class="ready-actions">
+                  <button class="btn btn-secondary" type="button" data-add-favorite data-item-id="ready-hall-entry" data-item-name="House Slippers Set" data-item-image="https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80" data-item-price="от 3 900 ₽" data-item-lead-time="8 дней" data-item-link="checkout.html" data-item-type="ready">В избранное</button>
+                  <button class="btn btn-primary" type="button" data-add-cart data-item-id="ready-hall-entry" data-item-name="House Slippers Set" data-item-image="https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1200&q=80" data-item-price="от 3 900 ₽" data-item-lead-time="8 дней" data-item-link="checkout.html" data-item-type="ready">В корзину</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="pagination-wrap" data-ready-pagination></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <div>
+              <span class="eyebrow">Решения под заказ</span>
+              <h2>Когда нужен индивидуальный сценарий</h2>
+            </div>
+            <p>Эти направления подходят для проектов с нестандартными размерами, особыми материалами и персональной конфигурацией.</p>
+          </div>
+          <div class="custom-grid">
+            <article class="process-card" data-reveal>
+              <strong>Коллекции по сезону</strong>
+              <p class="section-text">Проектируем линейки осень-зима и весна-лето под реальные запросы магазинов и модные тренды.</p>
+              <a class="btn btn-secondary" href="contacts.html">Обсудить проект</a>
+            </article>
+            <article class="process-card" data-reveal>
+              <strong>Системы для магазинов</strong>
+              <p class="section-text">Разрабатываем корпоративные модели и эксклюзивные партии для розничных сетей и бутиков.</p>
+              <a class="btn btn-secondary" href="contacts.html">Отправить размеры</a>
+            </article>
+            <article class="process-card" data-reveal>
+              <strong>Комплексные заказы B2B</strong>
+              <p class="section-text">Единая стилистика для всего ассортимента с учётом капсул, фурнитуры и упаковки.</p>
+              <a class="btn btn-secondary" href="checkout.html">Перейти к заказу</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container catalog-layout catalog-layout-simple">
+          <aside class="catalog-filters" data-reveal>
+            <span class="eyebrow">Фильтры</span>
+            <form data-filter-form>
+              <label>
+                Поиск по каталогу
+                <input type="search" name="query" placeholder="Например, кроссовки или замша" autocomplete="off" />
+              </label>
+              <label>
+                Категория
+                <select name="category">
+                  <option value="all">Все категории</option>
+                  <option value="kitchen">Кроссовки</option>
+                  <option value="wardrobe">Ботинки</option>
+                  <option value="living">Лоферы</option>
+                  <option value="bathroom">Сандалии</option>
+                  <option value="office">Кеды</option>
+                  <option value="hall">Домашняя обувь</option>
+                </select>
+              </label>
+              <label>
+                Стиль
+                <select name="style">
+                  <option value="all">Все стили</option>
+                  <option value="minimal">Минимализм</option>
+                  <option value="modern">Современный</option>
+                  <option value="warm">Тёплый минимализм</option>
+                  <option value="scandi">Кежуал</option>
+                </select>
+              </label>
+              <label>
+                Сезон
+                <select name="room">
+                  <option value="all">Любой сезон</option>
+                  <option value="kitchen">Осень</option>
+                  <option value="bedroom">Зима</option>
+                  <option value="living">Весна</option>
+                  <option value="bathroom">Лето</option>
+                  <option value="office">Демисезон</option>
+                  <option value="hall">Унисекс</option>
+                </select>
+              </label>
+              <label>
+                Максимальная цена
+                <input type="number" name="priceMax" min="0" step="1000" placeholder="Например, 15000" />
+              </label>
+              <label>
+                Сортировка
+                <select name="sort">
+                  <option value="default">По умолчанию</option>
+                  <option value="price-asc">Сначала дешевле</option>
+                  <option value="price-desc">Сначала дороже</option>
+                  <option value="name-asc">По названию</option>
+                </select>
+              </label>
+              <div class="filter-actions">
+                <button class="btn btn-primary" type="submit">Показать модели</button>
+                <button class="btn btn-secondary" type="button" data-filter-reset>Сбросить</button>
+              </div>
+            </form>
+          </aside>
+
+          <div>
+            <div class="section-heading" data-reveal>
+              <div>
+                <span class="eyebrow">Модели под заказ</span>
+                <h2>Индивидуальные решения по фильтрам</h2>
+              </div>
+              <div>
+                <p>Карточки ниже можно открыть подробнее, добавить в избранное или сразу отправить в корзину для оформления.</p>
+                <span class="results-count" data-results-count>Найдено: 0</span>
+              </div>
+            </div>
+            <div class="catalog-grid" data-product-grid></div>
+            <div class="pagination-wrap" data-pagination></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-shell">
+          <div>
+            <strong>StepSeason Factory</strong>
+            <p class="product-meta">Каталог обуви на заказ для современных fashion-коллекций и магазинов.</p>
+          </div>
+          <div class="footer-links">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О нас</a>
+            <a href="portfolio.html">Портфолио</a>
+            <a href="contacts.html">Контакты</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+[
+  {
+    "token": "e09e7864056e37a2abbdcdf1a9fede0e56cdf0a1c0c0b8b69b7d89e2f7ff1325",
+    "userId": "user-admin",
+    "createdAt": "2026-06-16T12:05:54.527Z"
+  },
+  {
+    "token": "5e1d2d18b17ecde1d932abf09281c55c48906459a5d3bde5f54ac5e091541c57",
+    "userId": "user-admin",
+    "createdAt": "2026-06-16T12:09:48.644Z"
+  },
+  {
+    "token": "ee927d1af51c3820fd9472c4e9df750b43fe729024d3b5ac5bc488a6242d7b70",
+    "userId": "user-admin",
+    "createdAt": "2026-06-16T12:12:15.295Z"
+  },
+  {
+    "token": "9c8fb340b16a53b76032887852efe82a4f259554d2cb9b0e9f0c597ebe9fac53",
+    "userId": "user-admin",
+    "createdAt": "2026-06-16T12:14:18.578Z"
+  }
+]

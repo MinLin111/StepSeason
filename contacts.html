@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты | StepSeason Factory — обувная фабрика</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://db.onlinewebfonts.com/c/4e693065cb1e0d7ce90f0ae79a340fbb?family=Misto" rel="stylesheet"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="contacts-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.7"><path d="M4 20h16M6 20V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11M9 7V5a3 3 0 0 1 6 0v2" /></svg></span>
+          <span class="brand-copy"><span class="brand-title">StepSeason Factory</span><span class="brand-subtitle">обувная мануфактура</span></span>
+        </a>
+        <nav class="nav" data-nav>
+          <a href="index.html" data-nav-link="home">Главная</a>
+          <a href="catalog.html" data-nav-link="catalog">Каталог</a>
+          <a href="about.html" data-nav-link="about">О нас</a>
+          <a href="portfolio.html" data-nav-link="portfolio">Портфолио</a>
+          <a href="b2b.html" data-nav-link="b2b">Для бизнеса</a>
+          <a href="contacts.html" data-nav-link="contacts">Контакты</a>
+        </nav>
+        <div class="header-actions">
+          <a class="header-badge-link" href="favorites.html">Избранное <strong data-favorites-count>0</strong></a>
+          <a class="header-badge-link" href="cart.html">Корзина <strong data-cart-count>0</strong></a>
+          <a class="btn btn-primary" href="#lead-form">Оставить заявку</a>
+          <button class="menu-toggle" type="button" aria-label="Открыть меню" data-menu-toggle><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-shell">
+            <span class="eyebrow">Контакты</span>
+            <h1>Запишитесь на консультацию, замер или быстрый расчёт стоимости</h1>
+            <p>Контактная страница ведёт к действию и помогает не терять тёплые заявки.</p>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container contact-grid">
+          <article class="contact-card" data-reveal>
+            <span class="eyebrow">Связь</span>
+            <h2>Мы на связи ежедневно</h2>
+            <div class="contact-list">
+              <div class="contact-item"><strong>Телефон</strong><span>+7 (999) 123-45-67</span></div>
+              <div class="contact-item"><strong>Почта</strong><span>hello@stepseason.ru</span></div>
+              <div class="contact-item"><strong>Шоурум</strong><span>Москва, Ленинский проспект, 24</span></div>
+              <div class="contact-item"><strong>График</strong><span>Пн-Вс, 10:00-20:00</span></div>
+            </div>
+          </article>
+          <article class="form-card" id="lead-form" data-reveal>
+            <form data-lead-form>
+              <div class="field-row">
+                <label>Имя<input type="text" name="name" placeholder="Ваше имя" required /></label>
+                <label>Телефон<input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required /></label>
+              </div>
+              <label>Email<input type="email" name="email" placeholder="name@email.com" /></label>
+              <label>О проекте<textarea name="message" placeholder="Кратко опишите, какая обувь вам нужна"></textarea></label>
+              <button class="btn btn-primary" type="submit">Получить консультацию</button>
+              <div class="status-message" data-form-status></div>
+            </form>
+          </article>
+        </div>
+      </section>
+      <section>
+        <div class="container showroom-grid">
+          <article class="map-card" data-reveal>
+            <span class="eyebrow">Шоурум</span>
+            <h2>Приезжайте посмотреть материалы и обсудить проект лично</h2>
+            <p class="section-text">
+              В шоуруме можно увидеть реальные образцы кожи, замши, текстиля, подошв и фурнитуры, а также обсудить проект
+              с менеджером и дизайнером обуви.
+            </p>
+            <div class="contact-points">
+              <div class="contact-point">
+                <strong>Адрес</strong>
+                <p class="section-text">Москва, Ленинский проспект, 24</p>
+              </div>
+              <div class="contact-point">
+                <strong>Время визита</strong>
+                <p class="section-text">Пн-Вс, 10:00-20:00 по предварительной записи</p>
+              </div>
+            </div>
+          </article>
+          <div class="map-visual" data-reveal>
+            <div class="map-badge">
+              <strong>StepSeason Factory Showroom</strong>
+              <p>Удобный подъезд, парковка и зона консультаций с образцами материалов для обуви.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <div>
+              <span class="eyebrow">Частые вопросы</span>
+              <h2>Что обычно уточняют перед первым созвоном</h2>
+            </div>
+            <p>Этот блок снимает базовые возражения и помогает человеку легче оставить заявку.</p>
+          </div>
+          <div class="faq-grid">
+            <article class="faq-item" data-reveal>
+              <h3>Можно ли заказать только расчёт?</h3>
+              <p class="section-text">Да. Мы подготовим предварительную смету и концепцию, чтобы вы оценили бюджет и состав проекта.</p>
+            </article>
+            <article class="faq-item" data-reveal>
+              <h3>Работаете ли вы с дизайнерами обуви?</h3>
+              <p class="section-text">Да, часто подключаемся к проектам дизайнеров обуви и багмейкеров на стадии эскизов и подбора материалов.</p>
+            </article>
+            <article class="faq-item" data-reveal>
+              <h3>Сколько занимает производство?</h3>
+              <p class="section-text">Средний срок зависит от сложности модели и материалов, обычно от 12 до 35 дней после утверждения образца.</p>
+            </article>
+            <article class="faq-item" data-reveal>
+              <h3>Делаете ли вы примерочные замеры?</h3>
+              <p class="section-text">Да, снятие параметров стопы или анализ готовой колодки входит в рабочий процесс. Мы помогаем подобрать идеальную посадку.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-shell">
+          <div><strong>StepSeason Factory</strong><p class="product-meta">Оставьте контакты и получите персональный расчёт проекта обуви.</p></div>
+          <div class="footer-links"><a href="catalog.html">Каталог</a><a href="portfolio.html">Портфолио</a><a href="checkout.html">Оформить заказ</a></div>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

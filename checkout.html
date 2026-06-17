@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Оформление заказа | StepSeason Factory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://db.onlinewebfonts.com/c/4e693065cb1e0d7ce90f0ae79a340fbb?family=Misto" rel="stylesheet"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="checkout-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.7"><path d="M4 20h16M6 20V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11M9 7V5a3 3 0 0 1 6 0v2" /></svg></span>
+          <span class="brand-copy"><span class="brand-title">StepSeason Factory</span><span class="brand-subtitle">обувное производство</span></span>
+        </a>
+        <nav class="nav" data-nav>
+          <a href="index.html" data-nav-link="home">Главная</a>
+          <a href="catalog.html" data-nav-link="catalog">Каталог</a>
+          <a href="about.html" data-nav-link="about">О нас</a>
+          <a href="portfolio.html" data-nav-link="portfolio">Портфолио</a>
+          <a href="b2b.html" data-nav-link="b2b">Для бизнеса</a>
+          <a href="contacts.html" data-nav-link="contacts">Контакты</a>
+        </nav>
+        <div class="header-actions">
+          <a class="header-badge-link" href="favorites.html">Избранное <strong data-favorites-count>0</strong></a>
+          <a class="header-badge-link" href="cart.html">Корзина <strong data-cart-count>0</strong></a>
+          <a class="btn btn-primary" href="contacts.html#lead-form">Оставить заявку</a>
+          <button class="menu-toggle" type="button" aria-label="Открыть меню" data-menu-toggle><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="container checkout-grid">
+          <article class="checkout-summary" data-checkout-summary data-reveal></article>
+          <article class="form-card" data-reveal>
+            <form data-order-form>
+              <input type="hidden" name="productName" value="" />
+              <div class="field-row">
+                <label>Имя<input type="text" name="name" placeholder="Ваше имя" required /></label>
+                <label>Телефон<input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required /></label>
+              </div>
+              <div class="field-row">
+                <label>Email<input type="email" name="email" placeholder="name@email.com" /></label>
+                <label>Город<input type="text" name="city" placeholder="Москва" required /></label>
+              </div>
+              <label>Адрес доставки<input type="text" name="address" placeholder="Улица, дом, квартира или офис" required /></label>
+              <div class="field-row">
+                <label>Способ получения
+                  <select name="deliveryMethod">
+                    <option value="Доставка и проверка">Доставка и проверка</option>
+                    <option value="Самовывоз со склада">Самовывоз со склада</option>
+                    <option value="Транспортная компания">Транспортная компания</option>
+                  </select>
+                </label>
+                <label>Способ оплаты
+                  <select name="paymentMethod">
+                    <option value="Оплата после согласования">После согласования заказа</option>
+                    <option value="Онлайн по ссылке">Онлайн по ссылке</option>
+                    <option value="По счёту для юридического лица">По счёту для юридического лица</option>
+                  </select>
+                </label>
+              </div>
+              <div class="field-row">
+                <label>Ориентировочный бюджет
+                  <select name="budget">
+                    <option value="до 200 000 ₽">до 200 000 ₽</option>
+                    <option value="200 000–400 000 ₽">200 000–400 000 ₽</option>
+                    <option value="400 000–700 000 ₽">400 000–700 000 ₽</option>
+                    <option value="700 000+ ₽">700 000+ ₽</option>
+                  </select>
+                </label>
+                <label>Срок запуска
+                  <select name="deadline">
+                    <option value="Как можно скорее">Как можно скорее</option>
+                    <option value="В течение месяца">В течение месяца</option>
+                    <option value="Через 1-2 месяца">Через 1-2 месяца</option>
+                    <option value="Пока планирую">Пока планирую</option>
+                  </select>
+                </label>
+              </div>
+              <label>Детали заказа<textarea name="message" placeholder="Модель, размеры, сезон, материалы, пожелания по дизайну"></textarea></label>
+              <button class="btn btn-primary" type="submit">Оформить заказ</button>
+              <div class="status-message" data-form-status></div>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-shell">
+          <div><strong>StepSeason Factory</strong><p class="product-meta">Оформление заявки на обувь под ключ.</p></div>
+          <div class="footer-links"><a href="catalog.html">Каталог</a><a href="portfolio.html">Портфолио</a><a href="contacts.html">Контакты</a></div>
+        </div>
+      </div>
+    </footer>
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

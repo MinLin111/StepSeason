@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Избранная обувь | StepSeason Factory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://db.onlinewebfonts.com/c/4e693065cb1e0d7ce90f0ae79a340fbb?family=Misto" rel="stylesheet"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="catalog-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="1.7">
+              <path d="M4 20h16M6 20V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11M9 7V5a3 3 0 0 1 6 0v2" />
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <span class="brand-title">StepSeason Factory</span>
+            <span class="brand-subtitle">custom furniture atelier</span>
+          </span>
+        </a>
+        <nav class="nav" data-nav>
+          <a href="index.html" data-nav-link="home">Главная</a>
+          <a href="catalog.html" data-nav-link="catalog">Каталог</a>
+          <a href="about.html" data-nav-link="about">О нас</a>
+          <a href="portfolio.html" data-nav-link="portfolio">Портфолио</a>
+          <a href="b2b.html" data-nav-link="b2b">Для бизнеса</a>
+          <a href="contacts.html" data-nav-link="contacts">Контакты</a>
+        </nav>
+        <div class="header-actions">
+          <a class="header-badge-link" href="favorites.html">Избранное <strong data-favorites-count>0</strong></a>
+          <a class="header-badge-link" href="cart.html">Корзина <strong data-cart-count>0</strong></a>
+          <a class="btn btn-primary" href="contacts.html#lead-form">Оставить заявку</a>
+          <button class="menu-toggle" type="button" aria-label="Открыть меню" data-menu-toggle>
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-shell catalog-hero">
+            <span class="eyebrow">Избранное</span>
+            <h1>Сохранённые проекты и решения</h1>
+            <p>Здесь можно быстро вернуться к понравившимся позициям, убрать лишнее или перейти к оформлению заказа.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <div>
+              <span class="eyebrow">Подборка</span>
+              <h2>Ваше избранное</h2>
+            </div>
+            <p>Понравившиеся позиции сохраняются между посещениями и всегда доступны в этом разделе.</p>
+          </div>
+          <div class="catalog-grid" data-favorites-grid></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-shell">
+          <div>
+            <strong>StepSeason Factory</strong>
+            <p class="product-meta">Сохраняйте проекты и возвращайтесь к ним, когда будете готовы оформить заказ.</p>
+          </div>
+          <div class="footer-links">
+            <a href="catalog.html">Каталог</a>
+            <a href="cart.html">Корзина</a>
+            <a href="checkout.html">Оформить заказ</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

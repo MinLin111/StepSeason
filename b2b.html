@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Партнёрам | StepSeason Factory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://db.onlinewebfonts.com/c/4e693065cb1e0d7ce90f0ae79a340fbb?family=Misto" rel="stylesheet" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.7"><path d="M4 20h16M6 20V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11M9 7V5a3 3 0 0 1 6 0v2" /></svg></span><span class="brand-copy"><span class="brand-title">StepSeason Factory</span><span class="brand-subtitle">custom furniture atelier</span></span></a><nav class="nav" data-nav><a href="index.html" data-nav-link="home">Главная</a><a href="catalog.html" data-nav-link="catalog">Каталог</a><a href="about.html" data-nav-link="about">О нас</a><a href="portfolio.html" data-nav-link="portfolio">Портфолио</a><a href="b2b.html" data-nav-link="b2b">Для бизнеса</a>
+          <a href="contacts.html" data-nav-link="contacts">Контакты</a></nav><div class="header-actions"><a class="header-badge-link" href="favorites.html">Избранное <strong data-favorites-count>0</strong></a><a class="header-badge-link" href="cart.html">Корзина <strong data-cart-count>0</strong></a><a class="btn btn-primary" href="#b2b-form">Получить расчёт</a><button class="menu-toggle" type="button" aria-label="Открыть меню" data-menu-toggle><span></span><span></span><span></span></button></div></div></header>
+
+    <main>
+      <section class="page-hero"><div class="container"><div class="page-hero-shell b2b-hero"><span class="eyebrow">B2B-направление</span><h1>Обувь для офисов, апартаментов, HoReCa и комплексных объектов</h1><p>Работаем с юридическими лицами, дизайн обувиерами и застройщиками: смета, договор, поэтапная поставка и персональные скидки.</p><div class="hero-actions"><a class="btn btn-primary" href="#calculator">Рассчитать бюджет</a><a class="btn btn-secondary" href="auth.html">Создать B2B-аккаунт</a></div></div></div></section>
+
+      <section><div class="container"><div class="benefits-grid"><article class="benefit-card" data-reveal><span class="benefit-icon">01</span><h3>Работа по счёту</h3><p>Безналичная оплата, договор и закрывающие документы для юридических лиц.</p></article><article class="benefit-card" data-reveal><span class="benefit-icon">02</span><h3>Серийное производство</h3><p>Единый стандарт материалов и качества для нескольких помещений или объектов.</p></article><article class="benefit-card" data-reveal><span class="benefit-icon">03</span><h3>Персональная скидка</h3><p>Прогрессивная шкала скидок в зависимости от количества изделий.</p></article><article class="benefit-card" data-reveal><span class="benefit-icon">04</span><h3>История заказов</h3><p>B2B-кабинет хранит реквизиты, статусы и позволяет повторить заказ.</p></article></div></div></section>
+
+      <section id="calculator"><div class="container b2b-grid"><article class="form-card" data-reveal><span class="eyebrow">Калькулятор B2B</span><h2>Предварительная стоимость серии</h2><form data-b2b-calculator><label>Тип изделия<select name="type"><option value="workplace">Рабочее место</option><option value="wardrobe">Шкаф / система хранения</option><option value="reception">Стойка ресепшен</option><option value="kitchen">Кухня для апартаментов</option></select></label><div class="field-row"><label>Количество<input type="number" name="quantity" min="1" value="5" /></label><label>Цена за единицу<input type="number" name="unitPrice" min="0" step="1000" value="85000" /></label></div><button class="btn btn-primary" type="submit">Рассчитать</button></form></article><aside class="b2b-result-card" data-b2b-result data-reveal></aside></div></section>
+
+      <section id="b2b-form"><div class="container contact-layout"><article class="contact-card" data-reveal><span class="eyebrow">Коммерческое предложение</span><h2>Отправьте вводные по объекту</h2><p>Менеджер подготовит расчёт, предложит материалы и согласует график производства.</p><ul class="detail-list"><li>Смета по позициям</li><li>Сроки производства и монтажа</li><li>Условия оплаты и логистики</li><li>Персональная скидка</li></ul></article><article class="form-card" data-reveal><form data-lead-form><input type="hidden" name="leadType" value="b2b" /><div class="field-row"><label>Контактное лицо<input type="text" name="name" required /></label><label>Телефон<input type="tel" name="phone" required /></label></div><div class="field-row"><label>Email<input type="email" name="email" required /></label><label>Компания<input type="text" name="company" /></label></div><label>Описание объекта<textarea name="message" placeholder="Количество помещений, тип мебели, сроки и город"></textarea></label><button class="btn btn-primary" type="submit">Запросить предложение</button><div class="status-message" data-form-status></div></form></article></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container"><div class="footer-shell"><div><strong>StepSeason Factory B2B</strong><p class="product-meta">Комплексная обувь для бизнеса и профессиональных заказчиков.</p></div><div class="footer-links"><a href="catalog.html">Каталог</a><a href="portfolio.html">Портфолио</a><a href="contacts.html">Контакты</a></div></div></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+  [
+  {
+    "id": "user-admin",
+    "name": "Администратор",
+    "email": "admin@stepseason.ru",
+    "role": "admin",
+    "phone": "+7 (999) 000-00-01",
+    "passwordSalt": "c12abfa66f081840ceff989ea2d5057a",
+    "passwordHash": "8e07783431712855973dfb8fbef9270f541974c75f2b611323657d24038002a9d3bd374fa8e010faca9ea50b62720445639868a754fb0790dc3d5b1ad3e1963c",
+    "createdAt": "2026-06-15T09:57:49.984Z"
+  },
+  {
+    "id": "user-client",
+    "name": "Долина Лариса",
+    "email": "client@stepseason.ru",
+    "role": "b2c",
+    "phone": "+7 (999) 000-00-02",
+    "city": "Москва",
+    "passwordSalt": "0db409320f8b361a650a0f48fce3903b",
+    "passwordHash": "bd676a89120bcc6889ee900be9f5fb29b5ac7d2e92b42a6ee332094ec4a4e7ee181850c90bb40a397d41dea68cbc4b4651f619f3e593883f8eb3709de4c5e01f",
+    "createdAt": "2026-06-15T09:57:50.031Z"
+  },
+  {
+    "id": "user-b2b",
+    "name": "Семен Лобанов",
+    "email": "b2b@stepseason.ru",
+    "role": "b2b",
+    "phone": "+7 (999) 000-00-03",
+    "company": "ООО MedicLook",
+    "inn": "7701234567",
+    "passwordSalt": "acc7864f406481325ba85d9e8e17f806",
+    "passwordHash": "255aa5c4ff712a8c07d91b32699e3d04f3f205bf80c3c6a89758a03b18c4134043372352568b6229a3398ce2030d733f3873e7ad29ed781e77cea1a21114ce2c",
+    "createdAt": "2026-06-15T09:57:50.084Z"
+  }
+]
